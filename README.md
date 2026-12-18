@@ -4,7 +4,17 @@
 
 [Research portfolio](https://11yuzhengchen.github.io/) &nbsp; · &nbsp; [Google Scholar](https://scholar.google.com/citations?user=i-G_apIAAAAJ) &nbsp; · &nbsp; [ORCID](https://orcid.org/0000-0003-0192-0872)
 
-I study gastrointestinal cancers and *Helicobacter pylori* infection. My work combines gene expression analysis, medical imaging and clinical epidemiology. I also study how complications during pregnancy affect fetal growth.
+I study gastrointestinal cancers and *Helicobacter pylori* infection at Zhejiang University. I build models of gene expression in tissue and analyze how RNA splicing changes the proteins a cell can make. My clinical work spans cancer imaging and maternal and fetal health.
+
+## Predicting expression in a missing patch of tissue
+
+I used three colorectal cancer sections to test how far local expression patterns extend. I masked patches of tissue, predicted *GPT2* counts from nearby measurements and compared three models across 24,313 spatial tiles.
+
+[![Observed GPT2 abundance alongside single-scale and multiscale predictions](spatial.png)](https://11yuzhengchen.github.io/#predicting-gene-expression-across-tissue)
+
+A single neighborhood captured most of the improvement over sequencing depth alone. Combining scales helped in all three sections at 256 µm. At 512 µm, the simpler model performed better in one section.
+
+[Compare block sizes](https://11yuzhengchen.github.io/#predicting-gene-expression-across-tissue) · [Reproduce the analysis in R](https://github.com/11yuzhengchen/11yuzhengchen.github.io/tree/main/spatial)
 
 ## From RNA splicing to protein structure
 
@@ -37,4 +47,4 @@ Short reads can reveal a splice junction without telling us which other junction
 
 ## Research tools
 
-[**Nature Yu Lag 2**](https://github.com/11yuzhengchen/nature-yu-lag-2) helps authors check PubMed citations and spot claims that go beyond the evidence in biomedical reviews.
+[**Nature Yu Lag 2**](https://github.com/11yuzhengchen/nature-yu-lag-2) helps authors match claims in biomedical reviews to the studies and PubMed records that support them.
